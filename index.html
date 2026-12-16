@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Alvar Arias — iOS Developer & Swift Engineer. Building SwiftUI apps, Swift packages, and WatchOS experiences.">
-    <title>Alvar Arias — iOS Developer</title>
+    <meta name="description" content="Alvar Arias — Senior iOS Engineer (Swift, SwiftUI) and AI Native Developer. SwiftUI apps, Swift packages and agentic workflows.">
+    <title>Alvar Arias — Senior iOS Engineer &amp; AI Native Developer</title>
     <link rel="stylesheet" href="assets/css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -19,7 +19,9 @@
     <nav class="glass-nav">
         <div class="logo">Alvar<span>Arias</span></div>
         <ul class="nav-links">
+            <li><a href="#about">About</a></li>
             <li><a href="#apps">iOS Apps</a></li>
+            <li><a href="#ai">AI Projects</a></li>
             <li><a href="#packages">Packages</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#posts">Posts</a></li>
@@ -30,7 +32,9 @@
 
     <!-- MOBILE MENU -->
     <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" class="mobile-link">About</a>
         <a href="#apps" class="mobile-link">iOS Apps</a>
+        <a href="#ai" class="mobile-link">AI Projects</a>
         <a href="#packages" class="mobile-link">Packages</a>
         <a href="#skills" class="mobile-link">Skills</a>
         <a href="#posts" class="mobile-link">Posts</a>
@@ -40,7 +44,7 @@
     <!-- HERO -->
     <header id="home" class="hero">
         <div class="hero-content">
-            <p class="hero-tag reveal-text">iOS Developer &amp; Swift Engineer</p>
+            <p class="hero-tag reveal-text">Senior iOS Engineer | AI Native Developer</p>
             <h1 class="reveal-text">Hi, I'm <span class="gradient-text">Alvar Arias</span></h1>
             <p class="reveal-text delay-1">I build clean, testable Swift applications — from iOS apps and WatchOS experiences to reusable Swift packages with CI/CD pipelines.</p>
             <div class="hero-buttons reveal-text delay-2">
@@ -52,6 +56,7 @@
                 <span class="badge">SwiftUI</span>
                 <span class="badge">WatchOS</span>
                 <span class="badge">GitHub Actions</span>
+                <span class="badge">AI Agents</span>
             </div>
         </div>
         <div class="hero-image reveal-image">
@@ -68,6 +73,17 @@
             </div>
         </div>
     </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="portfolio-section">
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="glass-card" style="max-width: 900px; margin: 0 auto; padding: 40px; color: var(--text-secondary);">
+            <p style="margin-bottom: 18px;">I have spent the last 9 years building and shipping native iOS apps (Swift, SwiftUI), web platforms, and API integrations. Throughout my career—from developing B2B mobile solutions at ENCY AB and cutting onboarding times by 40% through REST API automation at KidPlay Canada, to co-founding startups and crafting open-source SwiftUI tools—my focus has always been on creating reliable, user-centered software.</p>
+            <p style="margin-bottom: 18px;">Today, I combine that experience with agentic development. Certified as an AI Native Developer (Technigo) and working daily with multi-agent workflows (Claude Code, OpenCode, Python, FastAPI, n8n), I build software faster while maintaining strict architectural standards and quality ownership.</p>
+            <p style="margin-bottom: 18px;">I am currently open to new opportunities—whether as a Senior iOS Engineer, AI Consultant, or Technical Solutions Specialist—and partnering with organizations to modernize their workflows and ship better products.</p>
+            <p><strong style="color: var(--text-primary);">Languages:</strong> Spanish (native) · English (full professional) · Swedish (professional)</p>
+        </div>
+    </section>
 
     <!-- iOS APPS -->
     <section id="apps" class="portfolio-section">
@@ -95,15 +111,15 @@
             <div class="glass-card app-card">
                 <div class="app-image gradient-orange"></div>
                 <div class="app-info">
-                    <h3>TV SVT Radio</h3>
-                    <p>iOS radio streaming app with background playback, live metadata display, and a full CI/CD pipeline via GitHub Actions.</p>
+                    <h3>SR-Player</h3>
+                    <p>Native iOS app for Sveriges Radio podcasts, with favorites, Firebase authentication, on-device language processing and a home-screen widget.</p>
                     <div class="tech-stack">
-                        <span class="tech-tag">Swift</span>
+                        <span class="tech-tag">SwiftUI</span>
                         <span class="tech-tag">AVFoundation</span>
-                        <span class="tech-tag">GitHub Actions</span>
-                        <span class="tech-tag">XCTest</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">WidgetKit</span>
                     </div>
-                    <a href="https://github.com/AlvarArias/TV_SVT_Radio" target="_blank" class="app-link">
+                    <a href="https://github.com/AlvarArias/SR-Player" target="_blank" class="app-link">
                         <i class="fab fa-github"></i> View on GitHub
                     </a>
                 </div>
@@ -163,6 +179,32 @@
         </div>
     </section>
 
+    <!-- AI PROJECTS -->
+    <section id="ai" class="portfolio-section">
+        <h2 class="section-title">AI &amp; <span class="gradient-text">Automation</span></h2>
+        <div class="apps-grid" style="max-width: 600px; margin: 0 auto;">
+
+            <div class="glass-card app-card">
+                <div class="app-image gradient-purple"></div>
+                <div class="app-info">
+                    <h3>AI Gantt Assistant</h3>
+                    <p>Project dashboard combining a Gantt chart with an AI chat that highlights the deliverables it mentions, plus a risk dashboard. Public demo code uses fictional data; n8n backend not included.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">n8n</span>
+                        <span class="tech-tag">OpenAI</span>
+                        <span class="tech-tag">Google Sheets</span>
+                        <span class="tech-tag">Vitest</span>
+                    </div>
+                    <a href="https://github.com/AlvarArias/ai-gantt-assistant" target="_blank" class="app-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
     <!-- SWIFT PACKAGES -->
     <section id="packages" class="portfolio-section">
         <h2 class="section-title">Swift <span class="gradient-text">Packages</span></h2>
@@ -171,14 +213,14 @@
             <div class="glass-card package-card">
                 <div class="package-icon"><i class="fas fa-cube"></i></div>
                 <div class="package-info">
-                    <h3>MyNeuroButton</h3>
-                    <p>Customizable neumorphic SwiftUI button with SF Symbol support, smooth animations, and cross-platform compatibility (iOS, macOS, tvOS).</p>
+                    <h3>MyNeuroUI</h3>
+                    <p>Neumorphic SwiftUI component library (toggle, slider, segmented control, text field, card, progress and more) with light and dark themes and VoiceOver support.</p>
                     <div class="tech-stack">
                         <span class="tech-tag">SwiftUI</span>
                         <span class="tech-tag">SPM</span>
                         <span class="tech-tag">iOS · macOS · tvOS</span>
                     </div>
-                    <a href="https://github.com/AlvarArias/MyNeuroButton" target="_blank" class="app-link">
+                    <a href="https://github.com/AlvarArias/MyNeuroUI" target="_blank" class="app-link">
                         <i class="fab fa-github"></i> View on GitHub
                     </a>
                 </div>
@@ -193,7 +235,7 @@
                         <span class="tech-tag">Swift</span>
                         <span class="tech-tag">SPM</span>
                         <span class="tech-tag">URLSession</span>
-                        <span class="tech-tag">Combine</span>
+                        <span class="tech-tag">async/await</span>
                     </div>
                     <a href="https://github.com/AlvarArias/CallDixio" target="_blank" class="app-link">
                         <i class="fab fa-github"></i> View on GitHub
@@ -213,7 +255,7 @@
                 <i class="fab fa-apple skill-icon"></i>
                 <h3>iOS / Apple</h3>
                 <ul>
-                    <li>Swift · SwiftUI</li>
+                    <li>Swift · SwiftUI · UIKit</li>
                     <li>Combine · async/await</li>
                     <li>Core Data · AVFoundation</li>
                     <li>WatchOS · WatchConnectivity</li>
@@ -248,13 +290,40 @@
                 </ul>
             </div>
 
+            <div class="glass-card skill-category">
+                <i class="fas fa-robot skill-icon"></i>
+                <h3>AI &amp; Automation</h3>
+                <ul>
+                    <li>Claude Code · OpenCode</li>
+                    <li>Prompt Engineering</li>
+                    <li>n8n · Webhooks</li>
+                    <li>Python · FastAPI</li>
+                    <li>PostgreSQL</li>
+                    <li>Azure Machine Learning</li>
+                </ul>
+            </div>
+
         </div>
     </section>
 
-    <!-- MEDIUM POSTS -->
+    <!-- POSTS -->
     <section id="posts" class="posts-section">
-        <h2 class="section-title">Medium <span class="gradient-text">Posts</span></h2>
+        <h2 class="section-title">Technical <span class="gradient-text">Posts</span></h2>
         <div class="posts-grid">
+
+            <a href="https://dev.to/alvararias/how-to-read-data-from-google-sheets-using-sheetson-3h5o" target="_blank" class="glass-card post-card">
+                <div class="post-icon"><i class="fab fa-dev"></i></div>
+                <h3>How to read data from Google Sheets using Sheetson</h3>
+                <p>Using Sheetson to read data from a Google Sheet.</p>
+                <span class="post-link">Read on dev.to <i class="fas fa-arrow-right"></i></span>
+            </a>
+
+            <a href="https://dev.to/alvararias/core-data-in-swiftui-simple-example-48fb" target="_blank" class="glass-card post-card">
+                <div class="post-icon"><i class="fab fa-dev"></i></div>
+                <h3>Core Data in SwiftUI simple example</h3>
+                <p>A simple example of Core Data in a SwiftUI app.</p>
+                <span class="post-link">Read on dev.to <i class="fas fa-arrow-right"></i></span>
+            </a>
 
             <a href="https://medium.com/@alvararias/api-calls-in-swift-why-not-use-combine-f4aa00f03c53" target="_blank" class="glass-card post-card">
                 <div class="post-icon"><i class="fab fa-swift"></i></div>
@@ -292,7 +361,7 @@
         <div class="footer-content">
             <div class="footer-brand">
                 <h2>Alvar<span>Arias</span></h2>
-                <p>iOS Developer &amp; Swift Engineer</p>
+                <p>Senior iOS Engineer &amp; AI Native Developer</p>
                 <p class="footer-email"><a href="mailto:alvararias@gmail.com">alvararias@gmail.com</a></p>
             </div>
             <div class="social-links">
